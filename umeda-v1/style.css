@@ -415,3 +415,123 @@ footer{background:#151f2c;color:#e2e5eb;border-color:#74829c}
 .store-official{display:block;background:linear-gradient(105deg,#29394e,#1a2839);color:#fff;text-align:center;font-weight:700;border-radius:4px;padding:11px 8px;margin:15px 0 5px;text-decoration:none}
 #prices .pc-detail-box .table-scroll{margin:0}
 #facilities td{text-align:center}
+
+/* Umeda — Dark Platinum edition
+   White editorial surfaces; navy-toned metallic accents shared by all sections. */
+:root {
+  color-scheme: light;
+  --bg: #f3f5f7;
+  --panel: #fff;
+  --text: #202a37;
+  --ink: #172437;
+  --muted: #5b6470;
+  --border: #d1d9e2;
+  --line: #d1d9e2;
+  --blue: #39526c;
+  --gold: #526b82;
+  --gold-dark: #293c50;
+  --platinum-edge: #7e91a7;
+  --platinum-deep: #1a2738;
+  --platinum-metal: linear-gradient(112deg,#1d2b3d 0%,#34495e 30%,#506880 54%,#3e536b 67%,#24364a 100%);
+  --platinum-sheen: repeating-linear-gradient(0deg,#ffffff05 0px,#ffffff05 1px,transparent 1px,transparent 3px),var(--platinum-metal);
+}
+body { background: var(--bg); color: var(--text); }
+.hero {
+  background-color:#101b2b;
+  background-image:linear-gradient(90deg,#08111eeb 0%,#0b172aab 45%,#0a1b3026 100%),url("images/hero-umeda.png");
+  border-bottom:2px solid #6e829b;
+}
+.hero h1,.hero h1 em { color:#f7faff; }
+.hero-sub { color:#f0f4fa; border-bottom-color:#9cabc0; }
+.hero .eyebrow { color:#e0e8f3; }
+.contents { background:var(--bg); }
+.contents h2 { color:var(--ink); }
+.contents h2::before,.contents h2::after { background:linear-gradient(90deg,#92a2b6,#405b75); }
+.toc-intro { color:var(--muted); }
+.contents .toc-link {
+  background:linear-gradient(155deg,#fff 45%,#f6f8fa);
+  border-color:#adbaca;
+  box-shadow:0 1px 3px #253e5910,inset 0 1px 0 #fff;
+}
+.contents .toc-link:hover {
+  border-color:#697f99;
+  background:#fff;
+  box-shadow:0 2px 8px #2d4b642b;
+}
+.contents .toc-link .toc-icon {
+  background:var(--platinum-sheen);
+  color:#f2f6fb;
+  border-right:1px solid #657a91;
+  box-shadow:inset 0 1px 0 #b2c5d577,inset 0 -1px 0 #101d3470;
+}
+.contents .toc-emoji { filter:drop-shadow(0 1px 2px #0b14217a); }
+.contents .toc-link .toc-text strong { color:var(--ink); }
+.contents .toc-link .chev { color:#405873; }
+.contents .toc-link.summary { grid-column:auto; }
+.content-section {
+  color:var(--text); background:var(--panel); border-color:var(--border);
+  box-shadow:0 2px 6px #1b2d4310;
+}
+.section-head { border-bottom-color:#6f849b; }
+.section-head h2 { color:var(--ink); }
+.section-head svg { color:#46617b; }
+.section-desc,.area-list-note,.area-info-note,.area-fee-note,.map-caption,.notice { color:var(--muted); }
+.pending,.method-grid>div,.answer { background:#eef2f6; border-color:#a9b8c8; }
+.pending span { color:#3d5670; }
+.content-section details.area-shop { border-color:#a4b2c2; background:#fff; }
+.content-section .area-shop > .area-shop-toggle,
+.content-section .area-shop[open] > .area-shop-toggle {
+  background:var(--platinum-sheen);
+  color:#fff;
+  box-shadow:inset 3px 0 0 #9aafc7,inset 0 1px 0 #aebed440;
+  border-color:#8194aa;
+}
+.content-section .area-shop[open] > .area-shop-toggle {
+  background:repeating-linear-gradient(0deg,#ffffff05 0px,#ffffff05 1px,transparent 1px,transparent 3px),linear-gradient(112deg,#23354a,#526981 52%,#2d425a);
+}
+.content-section .area-shop > .area-shop-toggle .area-shop-chevron { border-color:#f2f6fb; }
+.content-section .area-shop > .area-shop-toggle .area-shop-banner { border-top-color:#8195ac; }
+.store-description { color:#38434f; }
+.store-heading,.store-card-heading h4 { color:var(--ink); }
+.store-fact,.store-pricing { border-color:var(--line); }
+.store-fact dt,.store-fee-label { color:#536170; }
+.store-fact dd { color:var(--text); }
+.store-fee-action,.back,.map-link,.price-source,.store-citation a { color:#3d5874; }
+.store-fee-content { background:#f1f4f7; }
+.store-fee-content h5 { color:#344c66; }
+.store-pricing p.store-fee-note { color:var(--muted); }
+th,td,.table-scroll th,.table-scroll td,
+#prices .pc-table th,#prices .pc-table td,
+#prices .pc-breakdown th,#prices .pc-breakdown td {
+  border-color:#cbd5e0;
+}
+thead th,.table-scroll thead th,.store-price-table thead th,
+#prices .pc-table thead th,#prices .pc-breakdown thead th {
+  color:#fff; background:var(--platinum-sheen);
+}
+tbody tr:nth-child(even),.table-scroll tbody tr:nth-child(even),
+.store-price-table tbody tr:nth-child(even) { background:#f0f3f6; }
+.store-price-table tbody th { background:#e4eaf0; color:#283b50; }
+#prices .pc-heading,#prices .pc-membership { color:#24374c; }
+#prices .pc-store-toggle { color:#3c5772; }
+#prices .pc-chevron { border-color:#526c86; }
+#prices .pc-note,#prices .pc-detail-note,#prices .pc-table td small { color:var(--muted); }
+#prices .pc-tab { background:#e6ebf1; color:#2d4056; border-color:#b6c4d4; }
+#prices .pc-tab[aria-selected="true"] {
+  background:var(--platinum-sheen); color:#fff; border-color:#b8c8dc;
+  box-shadow:0 0 0 1px #607b99,0 0 10px #8ca5c16b;
+}
+#prices .pc-tab[aria-selected="true"]::after { background:#344c65; border-color:#b8c8dc; }
+#prices .pc-detail>td { background:#eaf0f5; }
+#prices .pc-detail-box { background:#fff; border-color:#bdcad8; }
+.store-official {
+  background:var(--platinum-sheen); color:white;
+  border:1px solid #506a85;
+}
+.store-official:hover { background:#3a536d; }
+.map-toolbar,.map-store { background:#f7f9fb; color:#344d66; border-color:#b9c6d4; }
+.map-store[aria-pressed=true] { background:#e9eff5; border-color:#728ba5; box-shadow:inset 3px 0 0 #536e8c; }
+.map-open { color:#3b5672; }
+details:not(.store-pricing):not(.area-shop) { background:#f8fafb; border-color:#cbd5df; }
+details:not(.store-pricing):not(.area-shop)>summary { color:#293f57; }
+footer { background:#19293b; color:#e1e9f2; border-color:#5a718a; }
